@@ -67,6 +67,7 @@ Honeypots that use an LLM to generate responses, so they can imitate any command
 - [Vigil](https://github.com/deadbits/vigil-llm) - Scanner for risky LLM inputs with canary-token checks for prompt leaks and goal hijacking.
 - [Rebuff](https://github.com/protectai/rebuff) - Prompt-injection detector that puts canary words in prompts to detect leaks. *Archived.*
 - [agent-canary](https://github.com/DorianChn/shanchuanzhi-agent-canary) - Decoy MCP tools and canary tokens that alert when an agent is hijacked or leaks data.
+- [Lure](https://github.com/SilentMesh-Systems/Lure) - Self-hosted defense for AI agents that uses canary records and decoy MCP tools to flag suspicious actions.
 - [Tracebit canary honeytokens skill](https://github.com/tracebit-com/tracebit-canary-honeytokens-skill) - Agent skill that deploys canary credentials with Tracebit Community Edition.
 - [meridian-portal](https://github.com/chrisochrisochriso-cmyk/meridian-portal) - Honeypot for AI agents: each trap puts a unique canary in the page, so the canary in the agent output proves the injection.
 - [MIRAGE](https://github.com/BrightGir/AI-Honeypot) - AI honeypot with decoy LLM personas and fake data to study prompt injection and jailbreaks.
