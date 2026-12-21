@@ -290,6 +290,7 @@ Training environments where RL agents learn to attack and defend networks, often
 - [Threat Actors Actively Targeting LLMs](https://www.greynoise.io/blog/threat-actors-actively-targeting-llms) - GreyNoise. Honeypot data on campaigns that scan for exposed LLM endpoints.
 - [GreyNoise Labs Grimoire](https://www.labs.greynoise.io/grimoire/) - Research write-ups based on GreyNoise sensor data.
 - [Catching AI Red Teamers in the Wild Using Reverse Prompt Injection](https://itnext.io/catching-ai-red-teamers-in-the-wild-using-reverse-prompt-injection-as-a-honeypot-detection-36e2f3327611) - Beelzebub team. Uses prompt injection in a honeypot to detect AI agents.
+- [Turning the Tables on AI Attackers](https://oumuamuawarden.hashnode.dev/turning-the-tables-using-a-honeypot-to-achieve-rce-against-cyber-agents) - ʻOumuamua. A high-interaction honeypot study comparing six AI agent configurations in an isolated lab.
 
 ## Courses and Training
 
