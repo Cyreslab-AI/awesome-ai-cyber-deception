@@ -81,6 +81,7 @@ Traps for attacks on [Model Context Protocol](https://modelcontextprotocol.io/) 
 - [honeymcp](https://github.com/kosiorkosa47/honeymcp) - Honeypot that imitates an MCP server to collect threat intelligence on attacks against AI agents.
 - [mcp-honeypot](https://github.com/cerebral-work/mcp-honeypot) - Research honeypot that watches agent attacks against MCP servers.
 - [f3-mcp-honeypot](https://github.com/5h4d0wn1k/f3-mcp-honeypot) - Decoy MCP tool server that fingerprints and traps AI agents.
+- [Decoyloom](https://github.com/codingalpha368/decoyloom) - Python honeypot that presents a synthetic enterprise workspace over MCP and REST, records which documents a visitor opens and which synthetic credentials they request, and alerts when those credentials are reused.
 - [Ollama-Honeypot](https://github.com/SakuraTomoya-Wzy/Ollama-Honeypot) - Honeypot that imitates an exposed Ollama LLM server.
 
 ### Tarpits and Poisoning Against AI Crawlers
